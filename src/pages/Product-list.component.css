@@ -1,0 +1,108 @@
+/* 🌤 Fondo de la página */
+:host {
+  display: block;
+  background-color: #ccf2ff;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+/* 🧭 Contenedor de filtros */
+.filtros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 85%;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* 🎨 Estilo de los campos de entrada (como Tienda Angular) */
+.filtros input[type="text"],
+.filtros input[type="number"] {
+  background-color: #fff8f0;
+  border: 2px solid #a77b5b;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  width: 220px;
+}
+
+.filtros input[type="text"]:focus,
+.filtros input[type="number"]:focus {
+  outline: none;
+  border-color: #704214;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(112, 66, 20, 0.4);
+}
+
+/* 🖱️ Efecto hover */
+.filtros input[type="text"]:hover,
+.filtros input[type="number"]:hover {
+  transform: translateY(-2px);
+  border-color: #b38b67;
+  background-color: #fdf6ed;
+}
+
+/* 🧱 Espaciado general */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  width: 85%;
+  margin: 0 auto 40px auto;
+}
+
+/* 🎨 Ajuste: fondo azul del área de filtros (buscador y botones) */
+.filtros,
+.filter-bar,
+.search-bar,
+.filters-container,
+.container-filtros {
+  background-color: #1565C0 !important; /* Azul solicitado */
+  color: #fff !important;
+  border-radius: 0 !important;
+}
+
+/* 🔹 Ajuste si los inputs están dentro */
+.filtros input,
+.filter-bar input,
+.search-bar input,
+.filters-container input,
+.container-filtros input {
+  background-color: #ffffff !important;
+  color: #000 !important;
+}
+
+/* 🔹 Ajuste si los botones están dentro */
+.filtros button,
+.filter-bar button,
+.search-bar button,
+.filters-container button,
+.container-filtros button {
+  background-color: #0d47a1 !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+/* 💙 Fondo azul para el área de filtros (React) */
+.filtros {
+  background-color: #1565C0 !important; /* Azul solicitado */
+  color: white !important;
+  border-radius: 0 !important;
+  margin-top: 0 !important;
+  width: 100% !important;
+  box-shadow: none !important;
+  padding: 20px !important;
+}
+ bien 
+
+
